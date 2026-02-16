@@ -1,0 +1,8 @@
+
+{
+  "name": "AegisHub",
+  "description": "A predictive disaster and health risk coordination system that enables proactive resource planning and demographic-aware emergency response.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
